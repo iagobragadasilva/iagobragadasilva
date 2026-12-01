@@ -1,20 +1,20 @@
 # GitHub Profile Setup Guide
 
-This guide explains how to publish and customize the special GitHub profile repository for **Iago Braga da Silva** (`iagobradasilva`).
+This guide explains how to publish and customize the special GitHub profile repository for **Iago Braga da Silva** (`iagobragadasilva`).
 
 ## 1. What this repository is
 
 GitHub displays the `README.md` from a public repository named exactly as your username on your profile page.
 
-- **Repository name:** `iagobradasilva`
-- **Owner:** `iagobradasilva`
-- **Profile URL:** `https://github.com/iagobradasilva`
-- **Profile repo URL (after creation):** `https://github.com/iagobradasilva/iagobradasilva`
+- **Repository name:** `iagobragadasilva`
+- **Owner:** `iagobragadasilva`
+- **Profile URL:** `https://github.com/iagobragadasilva`
+- **Profile repo URL (after creation):** `https://github.com/iagobragadasilva/iagobragadasilva`
 
 ## 2. Repository structure
 
 ```text
-iagobradasilva/
+iagobragadasilva/
 ├── README.md
 ├── assets/
 │   └── .gitkeep
@@ -30,9 +30,9 @@ Optional additions:
 
 ### Option A — GitHub Web UI
 
-1. Sign in to GitHub as `iagobradasilva`.
+1. Sign in to GitHub as `iagobragadasilva`.
 2. Click **New repository**.
-3. Set **Repository name** to `iagobradasilva` (exact match).
+3. Set **Repository name** to `iagobragadasilva` (exact match).
 4. Set visibility to **Public**.
 5. Do **not** initialize with a README, .gitignore, or license if you plan to push this local folder.
 6. Create the repository.
@@ -43,26 +43,26 @@ Optional additions:
 From the local repository directory:
 
 ```bash
-cd /home/zx51/github/iagobradasilva
+cd /home/zx51/github/iagobragadasilva
 git init
 git add .
 git commit -m "docs: add GitHub profile README"
-gh repo create iagobradasilva/iagobradasilva --public --source=. --remote=origin --push
+gh repo create iagobragadasilva/iagobragadasilva --public --source=. --remote=origin --push
 ```
 
 If the repository already exists, do **not** recreate it. Instead, add the remote and push carefully:
 
 ```bash
-cd /home/zx51/github/iagobradasilva
+cd /home/zx51/github/iagobragadasilva
 git init
 git add .
 git commit -m "docs: add GitHub profile README"
 git branch -M main
-git remote add origin git@github.com:iagobradasilva/iagobradasilva.git
+git remote add origin git@github.com:iagobragadasilva/iagobragadasilva.git
 git push -u origin main
 ```
 
-> If `origin` already exists, use `git remote set-url origin git@github.com:iagobradasilva/iagobradasilva.git`.
+> If `origin` already exists, use `git remote set-url origin git@github.com:iagobragadasilva/iagobragadasilva.git`.
 
 ## 4. Git commands (manual/local flow)
 
@@ -70,7 +70,7 @@ Use these commands from the generated folder:
 
 ```bash
 # 1) Enter the repository
-cd /home/zx51/github/iagobradasilva
+cd /home/zx51/github/iagobragadasilva
 
 # 2) Initialize git (if not already initialized)
 git init
@@ -88,7 +88,7 @@ git commit -m "docs: create professional GitHub profile"
 git branch -M main
 
 # 7) Add remote (SSH)
-git remote add origin git@github.com:iagobradasilva/iagobradasilva.git
+git remote add origin git@github.com:iagobragadasilva/iagobragadasilva.git
 
 # 8) Push
 git push -u origin main
@@ -97,7 +97,7 @@ git push -u origin main
 HTTPS alternative:
 
 ```bash
-git remote add origin https://github.com/iagobradasilva/iagobradasilva.git
+git remote add origin https://github.com/iagobragadasilva/iagobragadasilva.git
 git push -u origin main
 ```
 
@@ -115,22 +115,22 @@ Search for these placeholders and replace them:
 Check for remaining placeholders:
 
 ```bash
-cd /home/zx51/github/iagobradasilva
+cd /home/zx51/github/iagobragadasilva
 grep -R "REPLACE-WITH" -n README.md docs/SETUP.md
 ```
 
 ### Update personal links
 
 In `README.md`, review the **Connect With Me** section:
-- Confirm GitHub link: `https://github.com/iagobradasilva`
+- Confirm GitHub link: `https://github.com/iagobragadasilva`
 - Add LinkedIn URL.
 - Add email or remove the email badge if you do not want public email.
 - Optional: add a portfolio/blog badge only if you have a real, maintained URL.
 
 ### Adjust project links
 
-- `dumpflow`: already points to `https://github.com/iagobradasilva/dumpflow`.
-- `mklearn`: points to `https://github.com/iagobradasilva/mklearn`. Before publishing the profile, confirm that this repository is public on GitHub and contains the content you want recruiters to see. If it is private or not ready, replace the badge with a "Private / coming soon" note or remove the link.
+- `dumpflow`: already points to `https://github.com/iagobragadasilva/dumpflow`.
+- `mklearn`: points to `https://github.com/iagobragadasilva/mklearn`. Before publishing the profile, confirm that this repository is public on GitHub and contains the content you want recruiters to see. If it is private or not ready, replace the badge with a "Private / coming soon" note or remove the link.
 
 ## 6. Add a custom banner or avatar
 
@@ -165,7 +165,7 @@ The README includes third-party cards:
 
 ### Configuration notes
 
-- Replace `username=iagobradasilva` only if your username changes.
+- Replace `username=iagobragadasilva` only if your username changes.
 - These services may be rate-limited, slow, or temporarily unavailable.
 - Keep the fallback note in the README so missing cards do not look broken by intent.
 
@@ -184,7 +184,7 @@ For better reliability, you can self-host `github-readme-stats` (Vercel) and upd
 
 Before publishing, verify:
 
-- [ ] Repository name is exactly `iagobradasilva`.
+- [ ] Repository name is exactly `iagobragadasilva`.
 - [ ] Repository is **Public**.
 - [ ] `README.md` is at the repository root.
 - [ ] No placeholders remain (`REPLACE-WITH-*`).
@@ -201,7 +201,7 @@ Before publishing, verify:
 
 After pushing:
 
-1. Open `https://github.com/iagobradasilva`.
+1. Open `https://github.com/iagobragadasilva`.
 2. Confirm the profile README appears below your profile header.
 3. Click every link.
 4. Check rendering on mobile (or narrow browser window).

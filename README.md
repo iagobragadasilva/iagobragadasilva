@@ -12,8 +12,8 @@
 [![DevOps](https://img.shields.io/badge/DevOps-Platform_Practices-1F6FEB?style=for-the-badge&logo=kubernetes&logoColor=white)](#personal-lab--currently-exploring)
 
 <p>
-  <a href="https://github.com/iagobradasilva">
-    <img src="https://komarev.com/ghpvc/?username=iagobradasilva&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views counter for iagobradasilva" />
+  <a href="https://github.com/iagobragadasilva">
+    <img src="https://komarev.com/ghpvc/?username=iagobragadasilva&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views counter for iagobragadasilva" />
   </a>
 </p>
 
@@ -132,8 +132,8 @@ I work close to the operational reality of infrastructure: keeping systems relia
 
 ### dumpflow — Open Source
 
-<a href="https://github.com/iagobradasilva/dumpflow">
-  <img src="https://img.shields.io/badge/Repository-iagobradasilva%2Fdumpflow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repository badge for dumpflow" />
+<a href="https://github.com/iagobragadasilva/dumpflow">
+  <img src="https://img.shields.io/badge/Repository-iagobragadasilva%2Fdumpflow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repository badge for dumpflow" />
 </a>
 
 **An open-source modular Oracle Database backup and disaster recovery framework.**
@@ -159,8 +159,8 @@ I work close to the operational reality of infrastructure: keeping systems relia
 
 ### mklearn — Personal DevOps Lab
 
-<a href="https://github.com/iagobradasilva/mklearn">
-  <img src="https://img.shields.io/badge/Repository-iagobradasilva%2Fmklearn-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repository badge for mklearn" />
+<a href="https://github.com/iagobragadasilva/mklearn">
+  <img src="https://img.shields.io/badge/Repository-iagobragadasilva%2Fmklearn-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repository badge for mklearn" />
 </a>
 <img src="https://img.shields.io/badge/Status-Personal_Learning_Lab-6A737D?style=for-the-badge" alt="Status badge: Personal Learning Lab" />
 
@@ -205,12 +205,12 @@ I'm actively deepening my understanding of infrastructure and platform engineeri
 <div align="center">
 
 <!-- External cards depend on third-party services and may occasionally be unavailable. -->
-<img src="https://github-readme-stats.vercel.app/api?username=iagobradasilva&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub statistics card for iagobradasilva" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iagobradasilva&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Top languages card for iagobradasilva" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=iagobragadasilva&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub statistics card for iagobragadasilva" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iagobragadasilva&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Top languages card for iagobragadasilva" height="165" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=iagobradasilva&theme=transparent&hide_border=true" alt="GitHub streak statistics for iagobradasilva" height="165" />
+<img src="https://streak-stats.demolab.com?user=iagobragadasilva&theme=transparent&hide_border=true" alt="GitHub streak statistics for iagobragadasilva" height="165" />
 
 </div>
 
@@ -218,7 +218,7 @@ I'm actively deepening my understanding of infrastructure and platform engineeri
   <summary><strong>Stats fallback / notes</strong></summary>
 
   - These cards are rendered by third-party services and may be temporarily unavailable, rate-limited, or changed by their providers.
-  - If a card does not render, visit my profile directly: [github.com/iagobradasilva](https://github.com/iagobradasilva).
+  - If a card does not render, visit my profile directly: [github.com/iagobragadasilva](https://github.com/iagobragadasilva).
   - I intentionally avoid fake metrics, inflated badges, or static screenshots pretending to be live statistics.
 
 </details>
@@ -228,7 +228,7 @@ I'm actively deepening my understanding of infrastructure and platform engineeri
 <div align="center">
 
 <!-- Optional: remove this section if the graph service is unavailable or you prefer a lighter profile. -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=iagobradasilva&theme=github-compact&hide_border=true" alt="GitHub contribution activity graph for iagobradasilva" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=iagobragadasilva&theme=github-compact&hide_border=true" alt="GitHub contribution activity graph for iagobragadasilva" width="100%" />
 
 </div>
 
@@ -238,7 +238,7 @@ I'm actively deepening my understanding of infrastructure and platform engineeri
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-iagobradasilva-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iagobradasilva)
+[![GitHub](https://img.shields.io/badge/GitHub-iagobragadasilva-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iagobragadasilva)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-iagobragadasilva-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iagobragadasilva/)
 [![Email](https://img.shields.io/badge/Email-iago.braga.581%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iago.braga.581@gmail.com)
 

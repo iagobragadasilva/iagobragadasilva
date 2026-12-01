@@ -158,10 +158,10 @@ The profile avatar is configured in GitHub:
 
 The README includes third-party cards:
 
-- **GitHub Stats:** `github-readme-stats.vercel.app`
-- **Top Languages:** `github-readme-stats.vercel.app`
+- **GitHub Stats:** `github-stats-extended.vercel.app` (maintained successor of `github-readme-stats`)
+- **Top Languages:** `github-stats-extended.vercel.app`
 - **Streak:** `streak-stats.demolab.com`
-- **Activity Graph:** `github-readme-activity-graph.vercel.app`
+- **Activity Graph:** `github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev`
 
 ### Configuration notes
 
@@ -172,13 +172,15 @@ The README includes third-party cards:
 ### If a card breaks
 
 1. Confirm the URL loads in a browser.
-2. Check the service status/repository for outages.
+2. Check the upstream service repository for outages or domain changes.
 3. Remove the affected card, or replace it with a static text link to your GitHub profile.
 4. Do not replace live stats with fake screenshots or invented numbers.
 
+> Historical note: the public `github-readme-stats.vercel.app` instance returned `503` and its successor is `github-stats-extended.vercel.app`. The activity graph moved from `github-readme-activity-graph.vercel.app` to the Cloudflare Workers URL above. If either domain changes again, check the upstream repositories before editing the README.
+
 ### Optional: self-hosting stats
 
-For better reliability, you can self-host `github-readme-stats` (Vercel) and update the image URLs. This is optional and not required for initial publishing.
+For better reliability, you can self-host `github-stats-extended` and `github-readme-activity-graph` and update the image URLs. This is optional and not required for initial publishing.
 
 ## 8. Quality and safety checklist
 
@@ -194,6 +196,7 @@ Before publishing, verify:
 - [ ] mklearn is described as a personal learning lab, not production infrastructure.
 - [ ] No skill percentages or fake proficiency bars were added.
 - [ ] External stat cards render correctly on desktop and mobile.
+- [ ] Stats cards use the current maintained services (`github-stats-extended` and the Cloudflare Workers activity graph).
 - [ ] Images have meaningful alt text.
 - [ ] README renders correctly on GitHub.
 

@@ -204,9 +204,9 @@ I'm actively deepening my understanding of infrastructure and platform engineeri
 
 <div align="center">
 
-<!-- External cards depend on third-party services and may occasionally be unavailable. -->
-<img src="https://github-readme-stats.vercel.app/api?username=iagobragadasilva&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub statistics card for iagobragadasilva" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iagobragadasilva&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Top languages card for iagobragadasilva" height="165" />
+<!-- Cards by GitHub Stats Extended; third-party services may be rate-limited or unavailable. -->
+<img src="https://github-stats-extended.vercel.app/api?username=iagobragadasilva&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub statistics card for iagobragadasilva" height="165" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=iagobragadasilva&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Top languages card for iagobragadasilva" height="165" />
 
 <br />
 
@@ -217,7 +217,7 @@ I'm actively deepening my understanding of infrastructure and platform engineeri
 <details>
   <summary><strong>Stats fallback / notes</strong></summary>
 
-  - These cards are rendered by third-party services and may be temporarily unavailable, rate-limited, or changed by their providers.
+  - Cards are powered by GitHub Stats Extended, GitHub Streak Stats, and GitHub Readme Activity Graph. They are third-party services and may be temporarily unavailable, rate-limited, or changed by their providers.
   - If a card does not render, visit my profile directly: [github.com/iagobragadasilva](https://github.com/iagobragadasilva).
   - I intentionally avoid fake metrics, inflated badges, or static screenshots pretending to be live statistics.
 
@@ -227,8 +227,8 @@ I'm actively deepening my understanding of infrastructure and platform engineeri
 
 <div align="center">
 
-<!-- Optional: remove this section if the graph service is unavailable or you prefer a lighter profile. -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=iagobragadasilva&theme=github-compact&hide_border=true" alt="GitHub contribution activity graph for iagobragadasilva" width="100%" />
+<!-- Activity graph by GitHub Readme Activity Graph; third-party service. -->
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=iagobragadasilva&theme=github-compact&hide_border=true" alt="GitHub contribution activity graph for iagobragadasilva" width="100%" />
 
 </div>
 

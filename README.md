@@ -27,9 +27,48 @@ At **2Com Consulting** I work in an environment of **2,000+ Oracle Linux/RHEL se
 
 I work daily with AI coding agents (Claude Code, Codex). It is how my company builds software, and I study the fundamentals behind every piece I ship.
 
+In my own time I build **[capivaraflow](https://github.com/iagobragadasilva/capivaraflow)**, an open-source, self-hosted automation platform (details below).
+
 Currently deepening: **AWS**, **Terraform in production** and **managed Kubernetes**.
 
 > **Honesty note:** most of my professional work lives in private company repositories. Below I separate what runs in production at work from what I practice in my personal lab.
+
+## Featured Project
+
+<table>
+<tr>
+<td width="120" valign="top">
+<a href="https://github.com/iagobragadasilva/capivaraflow"><img src="https://raw.githubusercontent.com/iagobragadasilva/capivaraflow/main/docs/images/logo.png" width="110" alt="capivaraflow logo" /></a>
+</td>
+<td valign="top">
+
+### [capivaraflow](https://github.com/iagobragadasilva/capivaraflow)
+
+**A self-hosted automation platform in one Go binary: an AI assistant builds workflows, small apps and infrastructure on a visual canvas.**
+
+[![Go](https://img.shields.io/badge/Go-single_binary-00ADD8?style=flat&logo=go&logoColor=white)](https://github.com/iagobragadasilva/capivaraflow)
+[![SvelteKit](https://img.shields.io/badge/SvelteKit-embedded_UI-FF3E00?style=flat&logo=svelte&logoColor=white)](https://github.com/iagobragadasilva/capivaraflow)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue?style=flat)](https://github.com/iagobragadasilva/capivaraflow/blob/main/LICENSE)
+[![Release](https://img.shields.io/github/v/release/iagobragadasilva/capivaraflow?style=flat)](https://github.com/iagobragadasilva/capivaraflow/releases)
+
+</td>
+</tr>
+</table>
+
+My main open-source project. One place for the three kinds of work I do every day: process automation, internal tools and infrastructure. It runs on my own server, updated only from its GitHub releases.
+
+- **Workflows:** triggers (schedule, webhooks, forms, e-mail, git events), integrations and AI steps; kept as simple YAML, so they live in git.
+- **Apps:** pages built from blocks (charts, tables, forms, buttons) bound to the workspace's tables and workflows. No HTML is written.
+- **Infrastructure:** a built-in container engine with no Docker and no root (namespaces, overlayfs, cgroups v2, user-space networking). It covers applications with health checks, rolling updates and automatic rollback, routes with automatic HTTPS, jobs on a schedule and volumes.
+- **One way in:** everything goes through a REST API, shared by the web UI, the `capi` CLI, YAML apply/export and an MCP endpoint for external AI agents.
+- **Security:** encrypted secrets vault, role-based access, a guard on every outbound connection, and a security review on every pull request (gitleaks and private-data checks in CI).
+- **Engineering:** CGO-free static binary with the UI embedded; schema migrations on SQLite, PostgreSQL and MySQL; CI with tests, a coverage rule on changed code and browser tests on desktop and phone; self-update from GitHub releases, checked against their SHA-256 checksums.
+
+I design it, decide its direction and review every change. Most of the code is written with AI coding agents (Claude Code, Codex), the same way I work at my job.
+
+<p align="center">
+  <a href="https://github.com/iagobragadasilva/capivaraflow"><img src="https://raw.githubusercontent.com/iagobragadasilva/capivaraflow/main/docs/images/editor.png" width="85%" alt="capivaraflow workflow editor with the AI assistant" /></a>
+</p>
 
 ## Selected Work
 
